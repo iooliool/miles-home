@@ -1,5 +1,5 @@
 {
- "updated": 1796474135124,
+ "updated": 1796562850564,
  "channels": [
   {
    "id": "UCa4Q7pecRTebkB18FLT_JJA",
@@ -103,23 +103,23 @@
   {
    "ch": "UCH3rX9Q6H8FMncsECyHQs_Q",
    "src": "lock",
+   "id": "Zi35aVPEWfU",
+   "title": "留美博士六爻问卦，新墨西哥房产值不值｜八字命理風水六爻奇門｜陰陽五行. 天干地支",
+   "date": "2026-12-06",
+   "secs": 1247,
+   "say": "云隐终南新的一期，有人拿六爻问一处新墨西哥的房子值不值得买。拿实事起卦一步步断，比光讲理论好跟。我还没听。",
+   "bytes": 9050636,
+   "cover": true
+  },
+  {
+   "ch": "UCH3rX9Q6H8FMncsECyHQs_Q",
+   "src": "lock",
    "id": "GcClnxYRQGY",
    "title": "孩子暴躁拒学，母亲怀疑「淹死女鬼上身」？六爻一卦揭真相｜陰陽五行. 天干地支｜八字命理風水六爻奇門",
    "date": "2026-11-22",
    "secs": 1761,
    "say": "一个孩子暴躁不上学，家里疑心是撞了邪，道长起一卦拆开看。我没听过，按标题是拿真事讲六爻怎么断。",
    "bytes": 12798767,
-   "cover": true
-  },
-  {
-   "ch": "UCH3rX9Q6H8FMncsECyHQs_Q",
-   "src": "lock",
-   "id": "qVCbtZIkbPM",
-   "title": "“自见者不明 自是者不彰 自伐者无功 自矜者不长” 英偉達黃仁勛跌落神壇給我們普通人的啓示｜ 老子道德經",
-   "date": "2026-11-19",
-   "secs": 2856,
-   "say": "拿老子那四句“自见者不明”说事，借黄仁勋起了个头。我没听过，只看了标题，爱听道德经的可以点，想听故事的就跳过。",
-   "bytes": 20676180,
    "cover": true
   },
   {
@@ -216,9 +216,9 @@
   "kdf": "PBKDF2-SHA256",
   "iter": 600000,
   "salt": "nmD7+KMRB+GUsHSd0uVNYQ==",
-  "check_iv": "olswX2lh1H0MxeXS",
-  "check": "G3mhwqY7/tygfBNM4i5r6xbPeV0sFgo2adlqlw==",
+  "check_iv": "ZUPp/UUXvmzFrgdZ",
+  "check": "Kan/H33NGi+DeNXJU3NUjTXsWz7dr+CZf+cR/A==",
   "base": "https://iooliool.github.io/miles-pod/",
-  "at": 1796474135124
+  "at": 1796562850564
  }
 }
