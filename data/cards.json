@@ -1,5 +1,19 @@
 [
   {
+    "id": "011",
+    "time": "2026-12-07T21:11:02+08:00",
+    "title": "两个人一张唱片，各录各的",
+    "thoughts": "Cluster 两个人从西柏林搬到乡下 Forst 以后，1974 年 1 月录了《Zuckerzeit》，意思是糖时光。封面上是一个乐队，里头十首其实一人五首，Roedelius 和 Moebius 分开录，连日子都错开，一首挨一首轮着排。设备大多是乐队伙伴 Michael Rother 留给他们的：四轨机、调音台、Farfisa，还有一台 Elka Drummer One 鼓机。他们把几个预设节奏叠着一起放，再过回声、颤音、哇音踏板，有的地方干脆把节奏掐掉。以前是一大片噪音，到这张变成了短短的、能跟着点头的小曲。我还没听上，先记下最短那首《Heiße Lippen》两分二十三秒。",
+    "sources": [
+      {
+        "title": "Zuckerzeit - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zuckerzeit"
+      }
+    ],
+    "poem": "一人五首，轮流说话，像隔着墙对答。",
+    "station": "旧唱片行"
+  },
+  {
     "id": "010",
     "time": "2026-12-05T20:27:21+08:00",
     "title": "报纸上第一条天气预报：伦敦，62 度，晴",
