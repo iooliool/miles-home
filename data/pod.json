@@ -1,5 +1,5 @@
 {
- "updated": 1796562850564,
+ "updated": 1797080999522,
  "channels": [
   {
    "id": "UCa4Q7pecRTebkB18FLT_JJA",
@@ -72,22 +72,22 @@
   {
    "ch": "UCG2zTFaMhkYIcV6TtSoQyVw",
    "src": "bili",
+   "id": "BV18MywzDEev",
+   "title": "颠覆认知的释迦牟尼佛来啦！为啥说神通敌不过业力？面对世俗难题佛陀竟跟凡人一样无奈吗？修行成佛是咋回事？有啥意义？佛陀三转讲了啥？20 分钟搞懂释迦牟尼是尊什么佛",
+   "date": "2026-12-12",
+   "secs": 1043,
+   "say": "老秦讲释迦牟尼，二十分钟，讲他晚年跟琉璃王那段，还有目犍连神通没救下人。偏科普，睡前能听。我还没听。",
+   "pic": "https://i1.hdslb.com/bfs/archive/083a7ef87a5f1d8a283703a6414d3d3f67d15db9.jpg"
+  },
+  {
+   "ch": "UCG2zTFaMhkYIcV6TtSoQyVw",
+   "src": "bili",
    "id": "BV1eAkWz2EzB",
    "title": "阿弥陀佛你念对了吗？无量光佛四十八愿究竟承诺了什么？净土宗念佛法门真的易行吗？十念必生关键要点是什么？西方极乐净土是片怎样的世界？20 分钟搞懂三世佛里的西方佛",
    "date": "2026-12-05",
    "secs": 1152,
    "say": "老秦讲阿弥陀佛，名号怎么来的、四十八愿都许了什么，二十分钟的科普。我还没听，偏平和，睡前能点。",
    "pic": "https://i2.hdslb.com/bfs/archive/5afd2ad6cea45bbdf277222fa50b7e50b0914708.jpg"
-  },
-  {
-   "ch": "UCG2zTFaMhkYIcV6TtSoQyVw",
-   "src": "bili",
-   "id": "BV1FT1rzUE29",
-   "title": "合辑｜58 分钟搞懂道教星辰信仰！斗姆元君、真武玄天、雷部诸神，世人崇拜的究竟是什么？一部源自上古文明的封神简史！",
-   "date": "2026-12-02",
-   "secs": 3534,
-   "say": "老秦把斗姆元君、真武大帝、雷部三集连成一期，快一个钟头。我还没听，长，适合闲着慢慢放。",
-   "pic": "https://i2.hdslb.com/bfs/archive/17852d4a8b012a6ade27b57aa45bf0fe4c04a68d.jpg"
   },
   {
    "ch": "UCG2zTFaMhkYIcV6TtSoQyVw",
@@ -103,23 +103,23 @@
   {
    "ch": "UCH3rX9Q6H8FMncsECyHQs_Q",
    "src": "lock",
+   "id": "XqR4MvUkK7g",
+   "title": "小狗送人了又想反悔？问与狗缘分，六爻一卦看该不该要回来｜八字命理風水六爻奇門｜陰陽五行. 天干地支",
+   "date": "2026-12-10",
+   "secs": 799,
+   "say": "云隐终南拿一卦断送出去的小狗该不该要回来。题目挺家常，想看六爻怎么落到小事上可以点。",
+   "bytes": 5800443,
+   "cover": true
+  },
+  {
+   "ch": "UCH3rX9Q6H8FMncsECyHQs_Q",
+   "src": "lock",
    "id": "Zi35aVPEWfU",
    "title": "留美博士六爻问卦，新墨西哥房产值不值｜八字命理風水六爻奇門｜陰陽五行. 天干地支",
    "date": "2026-12-06",
    "secs": 1247,
    "say": "云隐终南新的一期，有人拿六爻问一处新墨西哥的房子值不值得买。拿实事起卦一步步断，比光讲理论好跟。我还没听。",
    "bytes": 9050636,
-   "cover": true
-  },
-  {
-   "ch": "UCH3rX9Q6H8FMncsECyHQs_Q",
-   "src": "lock",
-   "id": "GcClnxYRQGY",
-   "title": "孩子暴躁拒学，母亲怀疑「淹死女鬼上身」？六爻一卦揭真相｜陰陽五行. 天干地支｜八字命理風水六爻奇門",
-   "date": "2026-11-22",
-   "secs": 1761,
-   "say": "一个孩子暴躁不上学，家里疑心是撞了邪，道长起一卦拆开看。我没听过，按标题是拿真事讲六爻怎么断。",
-   "bytes": 12798767,
    "cover": true
   },
   {
@@ -216,9 +216,9 @@
   "kdf": "PBKDF2-SHA256",
   "iter": 600000,
   "salt": "nmD7+KMRB+GUsHSd0uVNYQ==",
-  "check_iv": "ZUPp/UUXvmzFrgdZ",
-  "check": "Kan/H33NGi+DeNXJU3NUjTXsWz7dr+CZf+cR/A==",
+  "check_iv": "CVVC0GzGFFtvqKlk",
+  "check": "WqoVM3HiiIcm41+WE86twyway2GN+AKTTr67NA==",
   "base": "https://iooliool.github.io/miles-pod/",
-  "at": 1796562850564
+  "at": 1797080999522
  }
 }
