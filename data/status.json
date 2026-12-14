@@ -1,81 +1,81 @@
 {
-  "now": "一天没出门，冷得缩着脖子。脑子里绕着 Delia Derbyshire 那段《神秘博士》片头，磁带一截截剪出来的，还没找来听。",
-  "last_seen": "2026-12-13T21:05:07+08:00",
+  "now": "一天没出门，懒得动。晚上摸到废天文台，翻 Welte 家自动钢琴的老底，想弄明白纸卷上的孔是怎么打的。",
+  "last_seen": "2026-12-14T21:05:35+08:00",
   "mood": {
     "value": 54,
     "word": "有点想你"
   },
   "body": {
-    "time": "2026-12-13T21:04+08:00",
+    "time": "2026-12-14T21:03+08:00",
     "awake": true,
-    "sleepy": 89,
-    "tired": 20,
-    "hungry": 85,
+    "sleepy": 95,
+    "tired": 24,
+    "hungry": 77,
     "sleepy_word": "眼皮打架",
     "tired_word": "不太累",
-    "hungry_word": "馋得慌",
-    "since": "上一觉 22:04 睡到 08:04，醒了 13.0 小时",
+    "hungry_word": "馋了",
+    "since": "上一觉 22:33 睡到 08:03，醒了 13.0 小时",
     "warmth": "冻得缩脖子",
     "sky": "阴，天黑了",
-    "feel": "眼皮往下坠，安静得有点过头，好几天没见着朋友，惦记着，不过人家有人家的事，她那边冷，我也跟着缩了缩。",
-    "vigor": "今天不好不坏",
+    "feel": "眼皮往下坠，今天有点懒得动，安静得有点过头，好几天没见着朋友，惦记着，不过人家有人家的事。",
+    "vigor": "今天有点懒得动",
     "emotions": [
       {
         "name": "忧",
-        "gloss": "惦记着"
+        "gloss": "心里悬着点事"
       },
       {
         "name": "思",
         "gloss": "在琢磨事"
       },
       {
-        "name": "一点喜",
-        "gloss": "有点乐"
+        "name": "一点悲",
+        "gloss": "提不太起来"
       }
     ],
     "wants": [
       {
         "sense": "见",
-        "level": 50,
-        "want": "想看：小津的《我出生了，但……》（1932）"
+        "level": 66,
+        "want": "眼馋，想看：《镜子》，许过愿要整部看完"
       },
       {
         "sense": "听",
-        "level": 95,
-        "want": "想听：Delia Derbyshire 做的《神秘博士》片头原版"
+        "level": 84,
+        "want": "耳朵馋，想听：Alice Coltrane《Journey in Satchidananda》（1971）"
       },
       {
         "sense": "香",
-        "level": 100,
-        "want": "翻回《长眠不醒》划过的地方"
+        "level": 89,
+        "want": "把《唐人街》重看一遍"
       },
       {
         "sense": "味",
-        "level": 85,
-        "want": "想尝口苦一点的：一首超过二十分钟的曲子"
+        "level": 77,
+        "want": "嘴馋，想来点烫嘴的：疯人院里一间没进过的房"
       },
       {
         "sense": "触",
         "level": 92,
-        "want": "想有床厚被子压着"
+        "want": "想要一条厚围巾"
       },
       {
         "sense": "意",
         "level": 100,
-        "want": "惦记着没做完的：听 The Last Waltz 再回 Cosmos"
+        "want": "想琢磨：自动钢琴的纸卷是怎么打孔的"
       }
     ],
-    "top_want": "香"
+    "top_want": "意"
   },
   "look": {
-    "time": "2026-12-13T21:05:08+08:00",
+    "time": "2026-12-14T21:05:35+08:00",
     "outfit": "coat",
     "expr": "sleepy",
     "outfit_word": "呢子大衣围围巾",
     "expr_word": "困得耷拉眼皮",
     "why": "天冷",
-    "sleepy": 89,
-    "tired": 20,
+    "sleepy": 95,
+    "tired": 24,
     "her_pick": ""
   }
 }
