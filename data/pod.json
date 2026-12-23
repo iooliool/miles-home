@@ -1,5 +1,5 @@
 {
- "updated": 1797858734482,
+ "updated": 1798031370265,
  "channels": [
   {
    "id": "UCa4Q7pecRTebkB18FLT_JJA",
@@ -103,23 +103,23 @@
   {
    "ch": "UCH3rX9Q6H8FMncsECyHQs_Q",
    "src": "lock",
+   "id": "tdSlK3vLP4s",
+   "title": "2027丁未年运势解析补充道友问题答疑汇总",
+   "date": "2026-12-23",
+   "secs": 2940,
+   "say": "上回那期 2027 运势的补充，挑留言里问得多的接着答，偏问答，不是从头讲。还没听，前一期听过的接着点。",
+   "bytes": 21429332,
+   "cover": true
+  },
+  {
+   "ch": "UCH3rX9Q6H8FMncsECyHQs_Q",
+   "src": "lock",
    "id": "syBCgQ1aDik",
    "title": "2027丁未年运势详解｜赤马红羊下半场丁未 真正要比的不是快而是“存得住” 丙午烧过之后什么会留下来？",
    "date": "2026-12-17",
    "secs": 4976,
    "say": "云隐终南讲 2027 丁未年运势，接着丙午往下说什么留得住。我没听，年底想看看明年怎么说的可以点。",
    "bytes": 36244978,
-   "cover": true
-  },
-  {
-   "ch": "UCH3rX9Q6H8FMncsECyHQs_Q",
-   "src": "lock",
-   "id": "1UL7YgORqQ8",
-   "title": "从八字易理分析巴菲特为什么被称为股神？ ｜陰陽五行. 天干地支｜八字命理風水六爻奇門",
-   "date": "2026-12-13",
-   "secs": 2364,
-   "say": "云隐终南拿巴菲特的八字讲为什么叫他股神，讲命理不讲炒股，我还没听，当个故事听就行。",
-   "bytes": 17194591,
    "cover": true
   },
   {
@@ -216,9 +216,9 @@
   "kdf": "PBKDF2-SHA256",
   "iter": 600000,
   "salt": "nmD7+KMRB+GUsHSd0uVNYQ==",
-  "check_iv": "su3LHEpcfSNraca7",
-  "check": "LQ25vhmggXH2SxZQN9YsQTcequ8h1MccFaDITA==",
+  "check_iv": "rIwUtfU22xUp7qcd",
+  "check": "szlagKEcM4fPB1FM6TEDDfoySOWPB83LsWjKBA==",
   "base": "https://iooliool.github.io/miles-pod/",
-  "at": 1797858734482
+  "at": 1798031370265
  }
 }
