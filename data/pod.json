@@ -1,5 +1,5 @@
 {
- "updated": 1798290456468,
+ "updated": 1798376846340,
  "channels": [
   {
    "id": "UCa4Q7pecRTebkB18FLT_JJA",
@@ -103,23 +103,23 @@
   {
    "ch": "UCH3rX9Q6H8FMncsECyHQs_Q",
    "src": "lock",
+   "id": "LMn835hF5fk",
+   "title": "为什么真正通透的人，看起来都很\"糊涂\"？【明道若昧 进道若退 夷道若颣】中國道家易學傳統文化老子道德經",
+   "date": "2026-12-27",
+   "secs": 3298,
+   "say": "讲《道德经》里“明道若昧、进道若退”那几句，为什么通透的人看着反倒糊涂。快一个钟头，慢慢听。",
+   "bytes": 23957705,
+   "cover": true
+  },
+  {
+   "ch": "UCH3rX9Q6H8FMncsECyHQs_Q",
+   "src": "lock",
    "id": "tdSlK3vLP4s",
    "title": "2027丁未年运势解析补充道友问题答疑汇总",
    "date": "2026-12-23",
    "secs": 2940,
    "say": "上回那期 2027 运势的补充，挑留言里问得多的接着答，偏问答，不是从头讲。还没听，前一期听过的接着点。",
    "bytes": 21429332,
-   "cover": true
-  },
-  {
-   "ch": "UCH3rX9Q6H8FMncsECyHQs_Q",
-   "src": "lock",
-   "id": "syBCgQ1aDik",
-   "title": "2027丁未年运势详解｜赤马红羊下半场丁未 真正要比的不是快而是“存得住” 丙午烧过之后什么会留下来？",
-   "date": "2026-12-17",
-   "secs": 4976,
-   "say": "云隐终南讲 2027 丁未年运势，接着丙午往下说什么留得住。我没听，年底想看看明年怎么说的可以点。",
-   "bytes": 36244978,
    "cover": true
   },
   {
@@ -132,6 +132,17 @@
    "say": "道长口头讲，没稿子，绕得厉害，五十多分钟里真讲《阴符经》的也就一半，中间常岔去讲八字和时事。老鼠秋天偷粮那个比方最好懂。想认真学别躺着听，当催眠倒合格。",
    "bytes": 23231222,
    "heard": true,
+   "cover": true
+  },
+  {
+   "ch": "UCMUnInmOkrWN4gof9KlhNmQ",
+   "src": "lock",
+   "id": "HtIQ_V1dMqU",
+   "title": "PHP大騷動 | 老高與小茉 Mr & Mrs Gao",
+   "date": "2026-12-23",
+   "secs": 804,
+   "say": "老高新的一期，标题就四个字“PHP大骚动”，讲的什么我还没点开。十三分钟出头，不长。",
+   "bytes": 5830432,
    "cover": true
   },
   {
@@ -205,9 +216,9 @@
   "kdf": "PBKDF2-SHA256",
   "iter": 600000,
   "salt": "nmD7+KMRB+GUsHSd0uVNYQ==",
-  "check_iv": "HiR1p53bGF2anFUh",
-  "check": "uHls3JyLJjLo/NiSY8uHo46tH/wGogTd8Zh+DA==",
+  "check_iv": "QPVSxSADEir6qwUH",
+  "check": "3sBduAklkbUEhTq6AMOL05N8rZVtYObijEAJ9w==",
   "base": "https://iooliool.github.io/miles-pod/",
-  "at": 1798290456468
+  "at": 1798376846340
  }
 }
